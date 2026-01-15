@@ -1,88 +1,70 @@
-# Portfolio Website
+# Portfolio Website - Tech kamau
 
-A modern, responsive portfolio website for a Data Analyst and Economic Graduate.
+A professional portfolio website for a Data Analyst and Economic Graduate built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Features
 
-- **Home Page**: Welcome section with quick links and skills overview
-- **About Page**: Personal information, education, and skills
-- **Projects Page**: Upload and display project files (Excel, Python, SQL, Word, Tableau)
-- **Contact Page**: Email form and WhatsApp button for direct communication
-- **CV Page**: Upload and download resume/CV
-- **Admin Panel**: Secure admin interface to manage all files (upload/delete)
+- **Home Page**: Professional introduction with value proposition
+- **About Page**: Business-focused personal information
+- **Skills Page**: Comprehensive technical skills breakdown
+- **Projects Page**: Detailed project showcase with file uploads
+- **Dashboards Page**: Interactive data visualizations
+- **Blog Page**: Case studies and insights
+- **Certifications Page**: Professional certifications and education
+- **Contact Page**: Email form, WhatsApp, GitHub, and LinkedIn links
+- **CV Page**: Resume viewing and download
+- **Admin Panel**: Content management system (password protected)
 
 ## Tech Stack
 
-- **Next.js 14** - React framework
-- **TypeScript** - Type safety
-- **Tailwind CSS** - Styling
-- **React Icons** - Icon library
-- **EmailJS** - Email functionality (optional)
+- **Framework**: Next.js 14
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: React Icons
 
 ## Getting Started
 
+### Prerequisites
+
+- Node.js 18+ installed
+- npm or yarn package manager
+
 ### Installation
 
-1. Install dependencies:
+1. Clone the repository:
+```bash
+git clone https://github.com/oness12/portfolio-website.git
+cd portfolio-website
+```
+
+2. Install dependencies:
 ```bash
 npm install
 ```
 
-2. Run the development server:
+3. Run the development server:
 ```bash
 npm run dev
 ```
 
-3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-## Configuration
+## Admin Access
 
-### Admin Password
+- **URL**: `/admin`
+- **Default Password**: `admin123` (change in `app/admin/page.tsx`)
 
-The default admin password is `admin123`. To change it, edit the `ADMIN_PASSWORD` constant in `app/admin/page.tsx`.
+## Deployment
 
-### Email Configuration
-
-The contact form currently uses a mailto link. To enable EmailJS:
-
-1. Sign up at [EmailJS](https://www.emailjs.com/)
-2. Get your Service ID, Template ID, and Public Key
-3. Update the email sending logic in `app/contact/page.tsx`
-
-### WhatsApp Number
-
-The WhatsApp number is set to `+254799408319`. To change it, update the number in:
-- `app/contact/page.tsx`
-- `components/Footer.tsx`
-
-## File Storage
-
-Files are currently stored in the browser's localStorage. For production use, consider:
-- Cloud storage (AWS S3, Google Cloud Storage)
-- Database storage
-- File server
-
-## Responsive Design
-
-The website is fully responsive and works on both desktop and mobile devices.
-
-## Pages
-
-- `/` - Home page
-- `/about` - About page
-- `/projects` - Projects page with file uploads
-- `/contact` - Contact page with email form and WhatsApp
-- `/cv` - CV upload and download page
-- `/admin` - Admin panel (password protected)
-
-## Build for Production
-
-```bash
-npm run build
-npm start
-```
+This project is ready to deploy on Vercel, Netlify, or any platform that supports Next.js.
 
 ## License
 
 MIT
 
+## Author
+
+**Tech kamau**
+- GitHub: [@oness12](https://github.com/oness12)
+- LinkedIn: [Onesmas Muchiri](https://www.linkedin.com/in/onesmas-muchiri-b4aa60284/)
+- Email: kamauthetech@gmail.com

@@ -37,3 +37,10 @@ next-env.d.ts
 /public/uploads/*
 !/public/uploads/.gitkeep
 
+# old files (not needed for Next.js)
+index.html
+script.js
+styles.css
+PAYMENT_DESTINATION.md
+PAYMENT_SETUP.md
+
